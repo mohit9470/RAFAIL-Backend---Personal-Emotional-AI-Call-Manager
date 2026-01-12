@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# RAFAIL specific
+call_logs/
+caller_memory/
+caller_memory_backup/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android build files (keep in separate repo)
+RAFAIL-Frontend/.gradle/
+RAFAIL-Frontend/build/
+RAFAIL-Frontend/local.properties
+RAFAIL-Frontend/.idea/
